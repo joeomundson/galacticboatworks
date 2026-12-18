@@ -25,7 +25,7 @@
   "name": "Galactic Boatworks",
   "description": "Mobile marine electrician serving Campbell River, BC.",
   "url": "https://galactic.boats",
-  "email": "galactic@mailjoe.net",
+  "email": "joe@galactic.boats",
   "telephone": "+16723901010",
   "areaServed": "Campbell River, BC",
   "address": { "@type": "PostalAddress", "addressLocality": "Campbell River", "addressRegion": "BC", "addressCountry": "CA" }
@@ -204,7 +204,7 @@
 <header class="topbar">
   <div class="wrap">
     <div class="brand">Galactic Boatworks</div>
-    <a class="top-cta" href="mailto:galactic@mailjoe.net?subject=Marine%20electrical%20inquiry" data-umami-event="email-topbar">Email galactic@mailjoe.net</a>
+    <a class="top-cta" href="mailto:joe@galactic.boats?subject=Marine%20electrical%20inquiry" data-umami-event="email-topbar">Email joe@galactic.boats</a>
   </div>
 </header>
 
@@ -218,7 +218,7 @@
       <div class="gold-bar"></div>
       <p class="lead">I come to your boat. No hauling it to a shop, no waiting weeks for a slot. Clean, reliable electrical work, fairly priced.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="mailto:galactic@mailjoe.net?subject=Marine%20electrical%20inquiry" data-umami-event="email-hero">Email me</a>
+        <a class="btn btn-primary" href="mailto:joe@galactic.boats?subject=Marine%20electrical%20inquiry" data-umami-event="email-hero">Email me</a>
         <a class="btn btn-ghost" href="sms:+16723901010" data-umami-event="text-hero">Text me</a>
         <!-- <a class="btn btn-ghost inapp-only" href="https://m.me/61591946428530" data-umami-event="messenger" hidden>Message me on Facebook</a> -->
       </div>
@@ -277,7 +277,7 @@
         </div>
         <div>
           <div class="price"><small>from</small> $200<small> / socket</small></div>
-          <div class="btn-row"><a class="btn btn-primary" href="mailto:galactic@mailjoe.net?subject=Marine%20electrical%20inquiry" data-umami-event="email-downrigger">Email about this</a></div>
+          <div class="btn-row"><a class="btn btn-primary" href="mailto:joe@galactic.boats?subject=Marine%20electrical%20inquiry" data-umami-event="email-downrigger">Email about this</a></div>
         </div>
       </div>
     </div>
@@ -354,12 +354,12 @@
       <h2>Got an electrical problem or project?</h2>
       <p>Send me a quick message describing what's going on.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="mailto:galactic@mailjoe.net?subject=Marine%20electrical%20inquiry" data-umami-event="email-contact">Send email</a>
+        <a class="btn btn-primary" href="mailto:joe@galactic.boats?subject=Marine%20electrical%20inquiry" data-umami-event="email-contact">Send email</a>
         <a class="btn btn-ghost" href="sms:+16723901010" data-umami-event="text-contact">Send text</a>
       </div>
       <p class="fb-note inapp-only" hidden>If you're here from Facebook, the above buttons won't work. You can copy my email/number to another app, or simply use the form below.</p>
       <p class="plain-contact">
-        <button type="button" class="copy-btn" data-copy="galactic@mailjoe.net" data-umami-event="copy-email">Copy email</button>
+        <button type="button" class="copy-btn" data-copy="joe@galactic.boats" data-umami-event="copy-email">Copy email</button>
         <button type="button" class="copy-btn" data-copy="672-390-1010" data-umami-event="copy-number">Copy number</button>
       </p>
       <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
@@ -435,9 +435,9 @@ document.getElementById('contact-form').addEventListener('submit', async functio
     var r = await fetch(f.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(f) });
     var j = await r.json();
     if (j.success) { s.textContent = "Thanks! I'll get back to you soon."; f.reset(); }
-    else { s.textContent = 'Something went wrong. Please email galactic@mailjoe.net instead.'; }
+    else { s.textContent = 'Something went wrong. Please email joe@galactic.boats instead.'; }
   } catch (err) {
-    s.textContent = 'Something went wrong. Please email galactic@mailjoe.net instead.';
+    s.textContent = 'Something went wrong. Please email joe@galactic.boats instead.';
   }
   b.disabled = false;
 });
